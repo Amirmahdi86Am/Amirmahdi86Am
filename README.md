@@ -1,50 +1,85 @@
+
+# 👋 Hey, I'm Amirmahdi Esmaeili
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+
+- 💻 DevOps & DevSecOps Enthusiast
+- 🌐 Interested in Frontend Development
+- 🚀 Learning and exploring new technologies.
+
+## 📊 GitHub Stats & Trophies
+
 <p align="center">
-  <img src="assets/hero.svg" alt="Amirmahdi Esmaeili, DevOps and DevSecOps with frontend on the side. An animated pipeline lights up plan, code, build, scan, test, deploy and monitor in turn." width="100%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=amirmahdi86am&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=amirmahdi86am&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <a href="https://amirmahdi.infinityfree.me/"><img src="https://img.shields.io/badge/Website-1F2A44?style=flat-square" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/"><img src="https://img.shields.io/badge/LinkedIn-1F2A44?style=flat-square" alt="LinkedIn" /></a>
-  <a href="https://t.me/im_amirmahdipv"><img src="https://img.shields.io/badge/Telegram-1F2A44?style=flat-square" alt="Telegram" /></a>
-  <a href="mailto:amirmahdiesmaeili2007@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=flat-square" alt="Email" /></a>
-</p>
-
-## About
-
-DevOps and DevSecOps enthusiast. I care about the path from code to production: Linux, containers, CI/CD, and keeping that path secure. I also enjoy frontend development, and I'm always learning and exploring new technologies.
-
-## Stack
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <b>DevOps and DevSecOps</b><br /><br />
-      <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,nginx,githubactions&perline=4" alt="Linux, Bash, Git, GitHub, Docker, Kubernetes, Nginx, GitHub Actions" /><br /><br />
-      Linux, networking, Git and GitHub, web servers, Docker, CI/CD, Kubernetes
-    </td>
-    <td width="50%" valign="top" align="center">
-      <b>Frontend</b><br /><br />
-      <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" /><br /><br />
-      HTML5, CSS3, JavaScript
-    </td>
-  </tr>
-</table>
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=amirmahdi86am&theme=github-dark&mode=dark" alt="GitHub stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=amirmahdi86am&theme=github-dark-blue&hide_border=true" alt="GitHub streak" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=amirmahdi86am&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=amirmahdi86am&theme=github-dark&mode=dark" alt="Top languages" width="100%" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=amirmahdi86am&theme=github-dark&mode=dark" alt="GitHub Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+### ⚙️ DevOps & DevSecOps
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,nginx,githubactions" alt="DevOps Tools" />
+</p>
+
+- **Linux**
+- **Networking**
+- **Git & GitHub**
+- **Web Servers**
+- **Docker**
+- **CI/CD**
+- **Kubernetes**
+
+### 💻 Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" alt="Frontend Tools" />
+</p>
+
+- **HTML5**
+- **CSS3**
+- **JavaScript**
+
+## 🔗 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/">
+    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://amirmahdi.infinityfree.me/">
+    <img src="https://img.icons8.com/color/48/domain.png" alt="Website" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:amirmahdiesmaeili2007@gmail.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Gmail" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://t.me/im_amirmahdipv">
+    <img src="https://img.icons8.com/color/48/telegram-app.png" alt="Telegram" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Amirmahdi86Am">
+    <img src="https://img.icons8.com/fluency/48/github.png" alt="GitHub" width="42" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=amirmahdi86am&theme=github-dark&mode=dark" alt="Contribution heatmap" width="100%" />
+  <sub>Icons by <a href="https://icons8.com/">Icons8</a></sub>
 </p>
 
+---
+
 <p align="center">
-  <sub>Plan, build, secure, ship. Then learn something new and do it again.</sub>
+  <sub>Amirmahdi Esmaeili · DevOps & DevSecOps · Frontend Development</sub>
 </p>
