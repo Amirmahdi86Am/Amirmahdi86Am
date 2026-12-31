@@ -18,12 +18,12 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/"><img src="https://img.icons8.com/color/48/linkedin.png" width="52" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/"><img src="./icons/linkedin.svg" width="52" alt="LinkedIn"/></a>
 &nbsp;&nbsp;
-<a href="https://amirmahdi.infinityfree.me/"><img src="https://img.icons8.com/color/48/domain.png" width="52" alt="Website"/></a>
+<a href="https://amirmahdi.infinityfree.me/"><img src="./icons/website.svg" width="52" alt="Website"/></a>
 &nbsp;&nbsp;
-<a href="mailto:amirmahdiesmaeili2007@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="52" alt="Email"/></a>
+<a href="mailto:amirmahdiesmaeili2007@gmail.com"><img src="./icons/email.svg" width="52" alt="Email"/></a>
 &nbsp;&nbsp;
-<a href="https://t.me/im_amirmahdipv"><img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="52" alt="Telegram"/></a>
+<a href="https://t.me/im_amirmahdipv"><img src="./icons/telegram.svg" width="52" alt="Telegram"/></a>
 
 </div>
