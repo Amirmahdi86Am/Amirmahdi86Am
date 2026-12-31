@@ -1,69 +1,113 @@
 name: Activity card
+
 on:
-schedule:
-- cron: "17 */6 * * *"
-workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
 permissions:
-contents: write
+  contents: write
+
 jobs:
-build:
-runs-on: ubuntu-latest
-steps:
-- uses: actions/checkout@v4
-- name: Draw activity.svg
-shell: python
-env:
-GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-LOGIN: ${{ github.repository_owner }}
-run: |
-import datetime, json, os, urllib.request
-query = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel weekday}}}}}}"
-req = urllib.request.Request("https://api.github.com/graphql",
-data=json.dumps({"query": query, "variables": {"u": os.environ["LOGIN"]}}).encode(),
-headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})
-cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-weeks = cal["weeks"]
-days = [d for w in weeks for d in w["contributionDays"]]
-active = sum(d["contributionCount"] > 0 for d in days)
-best = run = 0
-for d in days:
-run = run + 1 if d["contributionCount"] else 0
-best = max(best, run)
-current = 0
-past = days if days[-1]["contributionCount"] else days[:-1]
-for d in reversed(past):
-if not d["contributionCount"]:
-break
-current += 1
-colors = {"NONE": "#1C1E23", "FIRST_QUARTILE": "#4A3F28", "SECOND_QUARTILE": "#7D683D",
-"THIRD_QUARTILE": "#AD8F55", "FOURTH_QUARTILE": "#F0CF86"}
-sans = "font-family='Helvetica,Arial,sans-serif'"
-serif = "font-family='Georgia,serif'"
-out = ["",
-"",
-""]
-stats = [(cal["totalContributions"], "CONTRIBUTIONS"), (active, "ACTIVE DAYS"),
-(current, "CURRENT STREAK"), (best, "LONGEST STREAK")]
-for i, (value, label) in enumerate(stats):
-x = 135 + i * 210
-out.append(f"{value}")
-out.append(f"{label}")
-last = None
-for i, w in enumerate(weeks):
-x = 53 + i * 15
-first = datetime.date.fromisoformat(w["contributionDays"][0]["date"])
-if first.month != last and first.day <= 7:
-out.append(f"{first:%b}")
-last = first.month
-cells = "".join(f"
-{d['date']}: {d['contributionCount']}
-" for d in w["contributionDays"])
-out.append(f"{cells}")
-out.append("")
-open("activity.svg", "w").write("".join(out))
-- name: Commit
-run: |
-git config user.name "github-actions[bot]"
-git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-git add activity.svg
-git diff --cached --quiet || (git commit -m "Update activity card" && git push)
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw activity.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python - <<'PY'
+          import datetime
+          import json
+          import os
+          import urllib.request
+
+          query = """
+          query($u:String!) {
+            user(login:$u) {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays { date contributionCount contributionLevel weekday }
+                  }
+                }
+              }
+            }
+          }
+          """
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"u": os.environ["LOGIN"]}}).encode(),
+              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]}
+          )
+          with urllib.request.urlopen(request) as response:
+              payload = json.load(response)
+          cal = payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          weeks = cal["weeks"]
+          days = [day for week in weeks for day in week["contributionDays"]]
+          active = sum(day["contributionCount"] > 0 for day in days)
+
+          best = streak = 0
+          for day in days:
+              streak = streak + 1 if day["contributionCount"] else 0
+              best = max(best, streak)
+
+          current = 0
+          recent = days if days and days[-1]["contributionCount"] else days[:-1]
+          for day in reversed(recent):
+              if not day["contributionCount"]:
+                  break
+              current += 1
+
+          colors = {
+              "NONE": "#1C1E23",
+              "FIRST_QUARTILE": "#4A3F28",
+              "SECOND_QUARTILE": "#7D683D",
+              "THIRD_QUARTILE": "#AD8F55",
+              "FOURTH_QUARTILE": "#F0CF86",
+          }
+          sans = "font-family='Helvetica,Arial,sans-serif'"
+          serif = "font-family='Georgia,serif'"
+          svg = [
+              "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 290' width='900' height='290'>",
+              "<rect width='900' height='290' rx='18' fill='#0E0F12'/>",
+              "<rect x='14' y='14' width='872' height='262' rx='10' fill='none' stroke='#D4AF6A' stroke-opacity='.35'/>",
+          ]
+
+          stats = [
+              (cal["totalContributions"], "CONTRIBUTIONS"),
+              (active, "ACTIVE DAYS"),
+              (current, "CURRENT STREAK"),
+              (best, "LONGEST STREAK"),
+          ]
+          for index, (value, label) in enumerate(stats):
+              x = 135 + index * 210
+              svg.append(f"<text x='{x}' y='68' text-anchor='middle' {serif} font-size='34' fill='#F4F1EA'>{value}</text>")
+              svg.append(f"<text x='{x}' y='92' text-anchor='middle' {sans} font-size='11' letter-spacing='3' fill='#D4AF6A'>{label}</text>")
+
+          last_month = None
+          for index, week in enumerate(weeks):
+              x = 53 + index * 15
+              first = datetime.date.fromisoformat(week["contributionDays"][0]["date"])
+              if first.month != last_month and first.day <= 7:
+                  svg.append(f"<text x='{x}' y='134' {sans} font-size='11' fill='#8F8C86'>{first:%b}</text>")
+                  last_month = first.month
+              cells = "".join(
+                  f"<rect x='{x}' y='{144 + day['weekday'] * 15}' width='12' height='12' rx='3' fill='{colors[day['contributionLevel']]}'><title>{day['date']}: {day['contributionCount']}</title></rect>"
+                  for day in week["contributionDays"]
+              )
+              svg.append(f"<g opacity='1'><animate attributeName='opacity' values='1;.55;1' dur='4s' begin='{index * 0.08:.2f}s' repeatCount='indefinite'/>{cells}</g>")
+
+          svg.append("</svg>")
+          with open("activity.svg", "w", encoding="utf-8") as file:
+              file.write("".join(svg))
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add activity.svg
+          git diff --cached --quiet || (git commit -m "Update activity card" && git push)
