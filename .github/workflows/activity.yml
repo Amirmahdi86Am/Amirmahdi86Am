@@ -1,0 +1,69 @@
+name: Activity card
+on:
+schedule:
+- cron: "17 */6 * * *"
+workflow_dispatch:
+permissions:
+contents: write
+jobs:
+build:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v4
+- name: Draw activity.svg
+shell: python
+env:
+GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+LOGIN: ${{ github.repository_owner }}
+run: |
+import datetime, json, os, urllib.request
+query = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel weekday}}}}}}"
+req = urllib.request.Request("https://api.github.com/graphql",
+data=json.dumps({"query": query, "variables": {"u": os.environ["LOGIN"]}}).encode(),
+headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})
+cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+weeks = cal["weeks"]
+days = [d for w in weeks for d in w["contributionDays"]]
+active = sum(d["contributionCount"] > 0 for d in days)
+best = run = 0
+for d in days:
+run = run + 1 if d["contributionCount"] else 0
+best = max(best, run)
+current = 0
+past = days if days[-1]["contributionCount"] else days[:-1]
+for d in reversed(past):
+if not d["contributionCount"]:
+break
+current += 1
+colors = {"NONE": "#1C1E23", "FIRST_QUARTILE": "#4A3F28", "SECOND_QUARTILE": "#7D683D",
+"THIRD_QUARTILE": "#AD8F55", "FOURTH_QUARTILE": "#F0CF86"}
+sans = "font-family='Helvetica,Arial,sans-serif'"
+serif = "font-family='Georgia,serif'"
+out = ["",
+"",
+""]
+stats = [(cal["totalContributions"], "CONTRIBUTIONS"), (active, "ACTIVE DAYS"),
+(current, "CURRENT STREAK"), (best, "LONGEST STREAK")]
+for i, (value, label) in enumerate(stats):
+x = 135 + i * 210
+out.append(f"{value}")
+out.append(f"{label}")
+last = None
+for i, w in enumerate(weeks):
+x = 53 + i * 15
+first = datetime.date.fromisoformat(w["contributionDays"][0]["date"])
+if first.month != last and first.day <= 7:
+out.append(f"{first:%b}")
+last = first.month
+cells = "".join(f"
+{d['date']}: {d['contributionCount']}
+" for d in w["contributionDays"])
+out.append(f"{cells}")
+out.append("")
+open("activity.svg", "w").write("".join(out))
+- name: Commit
+run: |
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git add activity.svg
+git diff --cached --quiet || (git commit -m "Update activity card" && git push)
