@@ -13,12 +13,15 @@
 
 <div align="center">
 
+<div align="center">
+
 <img
-  src="./assets/amirmahdi-header.svg"
+  src="https://raw.githubusercontent.com/Amirmahdi86Am/Amirmahdi86Am/main/assets/amirmahdi-header.svg"
   width="100%"
   alt="Amirmahdi Esmaeili — DevOps and DevSecOps Enthusiast"
 >
 
+</div>
 <br><br>
 
 <!-- TERMINAL TYPING ANIMATION -->
