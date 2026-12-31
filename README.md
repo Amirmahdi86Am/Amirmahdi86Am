@@ -1,8 +1,8 @@
 <div align="center">
 
-<h2>Amirmahdi Esmaeili</h2>
+<img src="banner.svg" width="100%" alt="Amirmahdi Esmaeili: DevOps, DevSecOps and Frontend"/>
 
-<p>DevOps · DevSecOps · Frontend</p>
+<br/><br/>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="45%" alt="Animated coding illustration"/>
 
@@ -10,9 +10,9 @@
 
 <table>
 <tr>
-<th width="280">DevOps</th>
-<th width="280">DevSecOps</th>
-<th width="280">Frontend</th>
+<th width="280"><img src="https://img.shields.io/badge/DevOps-2F6690?style=for-the-badge" alt="DevOps"/></th>
+<th width="280"><img src="https://img.shields.io/badge/DevSecOps-4C956C?style=for-the-badge" alt="DevSecOps"/></th>
+<th width="280"><img src="https://img.shields.io/badge/Frontend-E76F51?style=for-the-badge" alt="Frontend"/></th>
 </tr>
 <tr>
 <td align="center" valign="top">
@@ -64,4 +64,3 @@ Building web interfaces
 <a href="https://t.me/im_amirmahdipv"><img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="40" alt="Telegram"/></a>
 
 </div>
-
