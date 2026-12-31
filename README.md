@@ -54,14 +54,7 @@
 
 ## 🔗 Connect with Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
-  </a>
-  <a href="mailto:you@example.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
-  </a>
-</p>
+<p align="center">   <a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/" target="_blank">     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40" />   </a>   <a href="https://amirmahdi.infinityfree.me/" target="_blank">     <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Website" width="40" height="40" />   </a>   <a href="mailto:amirmahdiesmaeili2007@gmail.com">     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Gmail" width="40" height="40" />   </a>   <a href="https://t.me/im_amirmahdipv" target="_blank">     <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="40" height="40" />   </a>   <a href="https://github.com/Amirmahdi86Am" target="_blank">     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />   </a> </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=amirmahdi86am&theme=github-dark&mode=dark" />
