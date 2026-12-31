@@ -53,22 +53,11 @@
 - **JavaScript**
 
 ## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://amirmahdi.infinityfree.me/">
-    <img src="https://img.shields.io/badge/Website-333333?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:amirmahdiesmaeili2007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://t.me/im_amirmahdipv">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://github.com/Amirmahdi86Am">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/](https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/linkedin.png](https://img.icons8.com/color/48/linkedin.png)" alt="LinkedIn" width="40"/>   \</a>   \&nbsp;   \<a href="[https://amirmahdi.infinityfree.me/](https://amirmahdi.infinityfree.me/)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/domain.png](https://img.icons8.com/color/48/domain.png)" alt="Website" width="40"/>   \</a>   \&nbsp;   \<a href="mailto\:amirmahdiesmaeili2007\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" alt="Gmail" width="40"/>   \</a>   \&nbsp;   \<a href="[https://t.me/im_amirmahdipv](https://t.me/im_amirmahdipv)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/telegram-app.png](https://img.icons8.com/color/48/telegram-app.png)" alt="Telegram" width="40"/>   \</a>   \&nbsp;   \<a href="[https://github.com/Amirmahdi86Am](https://github.com/Amirmahdi86Am)" target="\_blank">     \<img src="[https://img.icons8.com/fluency/48/github.png](https://img.icons8.com/fluency/48/github.png)" alt="GitHub" width="40"/>   \</a> \</p>
+
+\<p align="center">   \<sub>Icons by \<a href="[https://icons8.com](https://icons8.com)">Icons8\</a>\</sub> \</p>
+
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=amirmahdi86am&theme=github-dark&mode=dark" />
