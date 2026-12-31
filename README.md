@@ -1,234 +1,288 @@
-<!-- ═══════════════════ HEADER ═══════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B22,70:1F6FEB,100:8957E5&height=220&section=header&text=Amirmahdi%20Esmaeili&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DevOps%20%7C%20DevSecOps%20%7C%20Frontend&descAlignY=60&descSize=18" alt="Amirmahdi Esmaeili" />
+<!-- Neon Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:111827,100:7C3AED&height=230&section=header&text=AMIRMAHDI%20ESMAEILI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DEVOPS%20%7C%20DEVSECOPS%20%7C%20FRONTEND&descAlignY=61&descSize=16&animation=fadeIn" width="100%" alt="Amirmahdi Esmaeili Header"/>
 
+<!-- Typing Animation -->
 <a href="https://github.com/Amirmahdi86Am">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Amirmahdi+%F0%9F%91%8B;DevOps+%26+DevSecOps+Enthusiast;Exploring+Linux+%26+Cloud+Native+Tools;Automate.+Secure.+Deploy.;Learning+Something+New+Every+Day." alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Amirmahdi+Esmaeili;DevOps+%26+DevSecOps+Enthusiast;Linux+%7C+Docker+%7C+Kubernetes+%7C+CI%2FCD;Building%2C+automating+and+learning+every+day.;Turning+coffee+into+deployments+%E2%98%95" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://amirmahdi.infinityfree.me/">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:amirmahdiesmaeili2007@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://t.me/im_amirmahdipv">
-  <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-</a>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00F7FF?style=for-the-badge&labelColor=050816" alt="Always Learning"/>
+<img src="https://img.shields.io/badge/FOCUS-DEVOPS%20%26%20DEVSECOPS-8B5CF6?style=for-the-badge&labelColor=050816" alt="DevOps and DevSecOps"/>
+<img src="https://img.shields.io/badge/BASED%20ON-LINUX-22C55E?style=for-the-badge&labelColor=050816" alt="Linux"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Amirmahdi86Am&label=Profile%20Views&color=1F6FEB&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/Amirmahdi86Am?label=Followers&style=flat-square&color=8957E5&logo=github" alt="GitHub Followers" />
+<a href="https://github.com/Amirmahdi86Am">
+  <img src="https://komarev.com/ghpvc/?username=Amirmahdi86Am&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views"/>
+</a>
+<a href="https://github.com/Amirmahdi86Am?tab=followers">
+  <img src="https://img.shields.io/github/followers/Amirmahdi86Am?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&labelColor=050816&logo=github" alt="GitHub Followers"/>
+</a>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════ ABOUT ME ═══════════════════ -->
+<!-- About Me -->
+<table>
+<tr>
+<td width="58%" valign="top">
 
-## 👨‍💻 About Me
+## 👋 Hey, I'm Amirmahdi
 
-<img align="right" width="36%" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Coding Animation" />
+I'm a **DevOps & DevSecOps enthusiast** who enjoys exploring the world behind modern applications — from Linux systems and networks to containers, automation and secure delivery pipelines.
 
-I'm **Amirmahdi Esmaeili**, a DevOps and DevSecOps enthusiast interested in understanding how software goes from source code to production.
+I am also interested in **Frontend Development** and love learning how beautiful interfaces connect with reliable infrastructure.
 
-I enjoy exploring Linux systems, automating repetitive tasks, and learning how to build more reliable and secure deployment workflows.
+```bash
+$ ./amirmahdi.sh
 
-I also have an interest in frontend development and how web applications work across the stack.
-
-- 🐧 Exploring Linux and networking
-- 🐳 Learning containerization and orchestration
-- ⚙️ Exploring CI/CD and automation
-- 🔐 Interested in integrating security into DevOps
-- 🌐 Building my frontend development skills
-
-<br clear="both" />
-
-<!-- ═══════════════════ PROFILE CONFIG ═══════════════════ -->
-
-## 🖥️ `cat ~/profile.yaml`
-
-```yaml
-name: Amirmahdi Esmaeili
-username: Amirmahdi86Am
-
-focus:
-  - DevOps
-  - DevSecOps
-  - Frontend Development
-
-interests:
-  - Infrastructure Automation
-  - Containerization
-  - Linux Administration
-  - Network Fundamentals
-  - Secure Software Delivery
-
-toolbox:
-  operating_system: Linux
-  scripting: Bash
-  version_control: [Git, GitHub]
-  containers: [Docker, Kubernetes]
-  web_server: Nginx
-  ci_cd: GitHub Actions
-  frontend: [HTML, CSS, JavaScript]
-
-status: Always learning
+[+] Exploring Linux & Networking
+[+] Automating repetitive tasks
+[+] Learning Docker & Kubernetes
+[+] Building CI/CD pipelines
+[+] Improving every single day
 ```
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
+</td>
+<td width="42%" align="center">
 
-## 🛠️ Tech Stack
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" alt="Coding Animation"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Profile Identity -->
+<div align="center">
+
+## 🧬 `identity.json`
+
+</div>
+
+```json
+{
+  "name": "Amirmahdi Esmaeili",
+  "username": "Amirmahdi86Am",
+  "role": "DevOps & DevSecOps Enthusiast",
+  "interest": "Frontend Development",
+  "mindset": "Automate. Secure. Improve.",
+  "currently_learning": [
+    "Linux",
+    "Networking",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "DevSecOps"
+  ],
+  "motto": "Small steps. Better systems."
+}
+```
+
+<br/>
+
+<!-- Tech Stack -->
+## ⚡ My Tech Universe
 
 <div align="center">
 
-### 🐧 Operating Systems & Scripting
+### 🐧 Systems, Automation & Version Control
 
-<img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" alt="Linux and Bash" />
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" alt="Linux Bash Git GitHub"/>
 
-<br/>
+<br/><br/>
 
-### 🐳 Containers & Infrastructure
+### 🐳 Containers, Servers & CI/CD
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx&theme=dark" alt="Docker, Kubernetes and Nginx" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions&theme=dark" alt="Docker Kubernetes Nginx GitHub Actions"/>
 
-<br/>
-
-### ⚙️ Version Control & CI/CD
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="Git, GitHub and GitHub Actions" />
-
-<br/>
+<br/><br/>
 
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS and JavaScript" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════ LEARNING ═══════════════════ -->
-
-## 🚀 Current Learning Journey
-
-| Domain | Areas I'm Exploring |
-| :--- | :--- |
-| 🐧 **Linux** | System administration, permissions and services |
-| 🌐 **Networking** | TCP/IP, DNS, HTTP and HTTPS |
-| 🐳 **Docker** | Images, containers, volumes and networking |
-| ☸️ **Kubernetes** | Pods, deployments and services |
-| ⚙️ **CI/CD** | Automated workflows and deployment pipelines |
-| 🔐 **DevSecOps** | Secure configurations and security best practices |
-| 💻 **Frontend** | Responsive layouts and JavaScript fundamentals |
-
-<br/>
-
-<!-- ═══════════════════ DEVOPS WORKFLOW ═══════════════════ -->
-
-## 🔄 Exploring the DevOps Lifecycle
-
-```mermaid
-flowchart LR
-    A[Code] --> B[Build]
-    B --> C[Test]
-    C --> D[Security Checks]
-    D --> E[Deploy]
-    E --> F[Monitor]
-    F --> A
-
-    style A fill:#1F6FEB,stroke:#58A6FF,color:#FFFFFF
-    style B fill:#6E40C9,stroke:#A371F7,color:#FFFFFF
-    style C fill:#238636,stroke:#3FB950,color:#FFFFFF
-    style D fill:#9E6A03,stroke:#D29922,color:#FFFFFF
-    style E fill:#1F6FEB,stroke:#58A6FF,color:#FFFFFF
-    style F fill:#6E40C9,stroke:#A371F7,color:#FFFFFF
-```
-
-<br/>
-
-<!-- ═══════════════════ GITHUB STATS ═══════════════════ -->
-
-## 📊 GitHub Analytics
-
+<!-- Skill Cards -->
 <div align="center">
 
-<img width="49%" src="https://www.gitskins.com/api/section/stats?username=Amirmahdi86Am&theme=github-dark&mode=dark" alt="GitHub Statistics" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=Amirmahdi86Am&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8957E5&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF" alt="GitHub Streak" />
+| ⚙️ DevOps & DevSecOps | 💻 Frontend Development |
+|:---:|:---:|
+| Linux & Bash | HTML5 |
+| Networking Fundamentals | CSS3 |
+| Git & GitHub | JavaScript |
+| Docker & Containers | Responsive Design |
+| Kubernetes | Web Fundamentals |
+| Nginx | Learning in Progress |
+| CI/CD & GitHub Actions | — |
+
+</div>
+
+<br/>
+
+<!-- DevOps Pipeline -->
+<div align="center">
+
+## 🔁 The Way I Think
+
+</div>
+
+```text
+       ┌─────────┐
+       │  CODE   │
+       └────┬────┘
+            │
+       ┌────▼────┐
+       │  BUILD  │
+       └────┬────┘
+            │
+       ┌────▼────┐
+       │  TEST   │
+       └────┬────┘
+            │
+    ┌───────▼────────┐
+    │ SECURITY CHECK │
+    └───────┬────────┘
+            │
+       ┌────▼────┐
+       │ DEPLOY  │
+       └────┬────┘
+            │
+       ┌────▼────┐
+       │ MONITOR │
+       └────┬────┘
+            │
+            └───────────────↻
+```
+
+> **Good software is not only written. It is automated, secured, deployed and continuously improved.**
+
+<br/>
+
+<!-- Current Mission -->
+<div align="center">
+
+## 🎯 Current Mission
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+
+### 🐧
+**Master Linux**
+
+</td>
+<td align="center" width="25%">
+
+### 🐳
+**Build with Docker**
+
+</td>
+<td align="center" width="25%">
+
+### ⚙️
+**Automate with CI/CD**
+
+</td>
+<td align="center" width="25%">
+
+### 🔐
+**Think Secure**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- GitHub Stats -->
+<div align="center">
+
+## 📊 GitHub Telemetry
+
+<a href="https://github.com/Amirmahdi86Am">
+  <img height="180em" src="https://www.gitskins.com/api/section/stats?username=amirmahdi86am&theme=github-dark&mode=dark" alt="GitHub Stats"/>
+</a>
+<a href="https://github.com/Amirmahdi86Am">
+  <img height="180em" src="https://streak-stats.demolab.com/?user=amirmahdi86am&theme=nightowl&hide_border=true&background=050816&ring=00F7FF&fire=8B5CF6&currStreakLabel=00F7FF&sideLabels=00F7FF&dates=FFFFFF" alt="GitHub Streak"/>
+</a>
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amirmahdi86Am&bg_color=0D1117&color=58A6FF&line=8957E5&point=58A6FF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
+<img width="80%" src="https://www.gitskins.com/api/section/stack?username=amirmahdi86am&theme=github-dark&mode=dark" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="90%" src="https://www.gitskins.com/api/section/heatmap?username=amirmahdi86am&theme=github-dark&mode=dark" alt="GitHub Activity Heatmap"/>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════ CONTACT ═══════════════════ -->
-
-## 🤝 Let's Connect
-
+<!-- Connect -->
 <div align="center">
 
+## 🌐 Connect With Me
+
 <p>
-  Interested in DevOps, Linux, automation or web development?
-  <br/>
-  I'm always happy to connect, share ideas and learn together.
+  <i>Have an idea, want to talk about technology, or just say hi?</i>
 </p>
 
 <a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;
 <a href="https://amirmahdi.infinityfree.me/">
-  <img src="https://img.icons8.com/fluency/48/domain.png" width="48" alt="Personal Website" />
+  <img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
-&nbsp;&nbsp;
 <a href="mailto:amirmahdiesmaeili2007@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Gmail" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-&nbsp;&nbsp;
 <a href="https://t.me/im_amirmahdipv">
-  <img src="https://img.icons8.com/fluency/48/telegram-app.png" width="48" alt="Telegram" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Amirmahdi86Am">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
 
 <br/><br/>
 
-<sub>Additional icons by <a href="https://icons8.com/">Icons8</a></sub>
+<a href="https://github.com/Amirmahdi86Am">
+  <img src="https://img.shields.io/badge/GitHub-Amirmahdi86Am-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════ FOOTER ═══════════════════ -->
-
+<!-- Terminal Footer -->
 <div align="center">
 
----
+## 🖥️ Terminal
 
 ```console
-amirmahdi@linux:~$ echo "Automate. Secure. Deploy. Repeat."
-Automate. Secure. Deploy. Repeat.
+amirmahdi@devops:~$ echo "Automate. Secure. Deploy."
+Automate. Secure. Deploy.
+
+amirmahdi@devops:~$ exit
+Connection to ordinary development closed.
 ```
 
 <br/>
 
-**Keep learning. Keep building. Keep improving.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:111827,100:050816&height=140&section=footer" width="100%" alt="Footer"/>
 
-<sub>Made with 💙 by Amirmahdi Esmaeili</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B22,70:1F6FEB,100:8957E5&height=120&section=footer" alt="Footer" />
+<sub>
+  Designed with ⚡ by <b>Amirmahdi Esmaeili</b>
+  <br/>
+  DevOps & DevSecOps · Frontend Development · Always Learning
+</sub>
 
 </div>
