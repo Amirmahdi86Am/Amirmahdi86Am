@@ -1,0 +1,80 @@
+name: Activity card
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw activity.svg
+        shell: python
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          import datetime, json, os, urllib.request
+          query = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel weekday}}}}}}"
+          req = urllib.request.Request("https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"u": os.environ["LOGIN"]}}).encode(),
+              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})
+          cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          weeks = cal["weeks"]
+          days = [d for w in weeks for d in w["contributionDays"]]
+          active = sum(d["contributionCount"] > 0 for d in days)
+          best = run = 0
+          for d in days:
+              run = run + 1 if d["contributionCount"] else 0
+              best = max(best, run)
+          current = 0
+          past = days if days[-1]["contributionCount"] else days[:-1]
+          for d in reversed(past):
+              if not d["contributionCount"]:
+                  break
+              current += 1
+          colors = {"NONE": "#1C1E23", "FIRST_QUARTILE": "#4A3F28", "SECOND_QUARTILE": "#7D683D",
+                    "THIRD_QUARTILE": "#AD8F55", "FOURTH_QUARTILE": "#F0CF86"}
+          sans = "font-family='Helvetica,Arial,sans-serif'"
+          serif = "font-family='Georgia,serif'"
+          out = ["<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 340' width='900' height='340'>",
+                 "<rect width='900' height='340' rx='18' fill='#0E0F12'/>",
+                 "<rect x='14' y='14' width='872' height='312' rx='10' fill='none' stroke='#D4AF6A' stroke-opacity='.35'/>"]
+          out.append(f"<text x='53' y='52' {serif} font-size='20' fill='#F4F1EA'>GitHub Activity</text>")
+          out.append(f"<text x='845' y='52' text-anchor='end' {sans} font-size='11' letter-spacing='3' fill='#8F8C86'>LAST 12 MONTHS</text>")
+          out.append("<path d='M53 68H845' stroke='#D4AF6A' stroke-opacity='.25'/><g transform='translate(0 44)'>")
+          stats = [(cal["totalContributions"], "TOTAL CONTRIBUTIONS"), (active, "ACTIVE DAYS"),
+                   (current, "CURRENT STREAK (DAYS)"), (best, "LONGEST STREAK (DAYS)")]
+          for i, (value, label) in enumerate(stats):
+              x = 135 + i * 210
+              out.append(f"<text x='{x}' y='68' text-anchor='middle' {serif} font-size='34' fill='#F4F1EA'>{value}</text>")
+              out.append(f"<text x='{x}' y='92' text-anchor='middle' {sans} font-size='11' letter-spacing='1.5' fill='#D4AF6A'>{label}</text>")
+          last = None
+          for i, w in enumerate(weeks):
+              x = 53 + i * 15
+              first = datetime.date.fromisoformat(w["contributionDays"][0]["date"])
+              if first.month != last and first.day <= 7:
+                  out.append(f"<text x='{x}' y='134' {sans} font-size='11' fill='#8F8C86'>{first:%b}</text>")
+                  last = first.month
+              cells = "".join(f"<rect x='{x}' y='{144 + d['weekday'] * 15}' width='12' height='12' rx='3' fill='{colors[d['contributionLevel']]}'><title>{d['date']}: {d['contributionCount']}</title></rect>" for d in w["contributionDays"])
+              out.append(f"<g opacity='1'><animate attributeName='opacity' values='1;.55;1' dur='4s' begin='{i * 0.08:.2f}s' repeatCount='indefinite'/>{cells}</g>")
+          start, end = (datetime.date.fromisoformat(days[i]["date"]) for i in (0, -1))
+          out.append(f"<text x='53' y='268' {sans} font-size='11' fill='#8F8C86'>{start:%b %d, %Y} - {end:%b %d, %Y}</text>")
+          out.append(f"<text x='640' y='268' text-anchor='end' {sans} font-size='11' fill='#8F8C86'>Less</text>")
+          for i, c in enumerate(colors.values()):
+              out.append(f"<rect x='{648 + i * 16}' y='258' width='12' height='12' rx='3' fill='{c}'/>")
+          out.append(f"<text x='734' y='268' {sans} font-size='11' fill='#8F8C86'>More</text>")
+          out.append(f"<text x='845' y='269' text-anchor='end' {serif} font-size='16' fill='#D4AF6A'>{end.year}</text></g>")
+          out.append("</svg>")
+          open("activity.svg", "w").write("".join(out))
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add activity.svg
+          git diff --cached --quiet || (git commit -m "Update activity card" && git push)
