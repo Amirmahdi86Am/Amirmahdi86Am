@@ -4,7 +4,9 @@
 
 <p>DevOps · DevSecOps · Frontend</p>
 
-<br/>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="45%" alt="Animated coding illustration"/>
+
+<br/><br/>
 
 <table>
 <tr>
@@ -62,3 +64,4 @@ Building web interfaces
 <a href="https://t.me/im_amirmahdipv"><img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="40" alt="Telegram"/></a>
 
 </div>
+
