@@ -10,7 +10,7 @@
 
 <br/>
 
-<div align="center"><img src="./about-me.svg" width="50%" height="330" align="top" alt="About me: Frontend, DevOps and DevSecOps"/><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="50%" height="330" align="top" alt="Animated coding illustration"/></div>
+<div align="center"><img src="./about-me.svg" width="50%" height="330" align="middle" alt="About me: Frontend, DevOps and DevSecOps"/><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="50%" height="330" align="middle" alt="Animated coding illustration"/></div>
 
 <br/>
 
