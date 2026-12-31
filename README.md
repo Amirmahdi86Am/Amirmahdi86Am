@@ -1,50 +1,64 @@
 <div align="center">
 
-<!-- Neon Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:111827,100:7C3AED&height=230&section=header&text=AMIRMAHDI%20ESMAEILI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DEVOPS%20%7C%20DEVSECOPS%20%7C%20FRONTEND&descAlignY=61&descSize=16&animation=fadeIn" width="100%" alt="Amirmahdi Esmaeili: DevOps, DevSecOps and Frontend"/>
+<h2>Amirmahdi Esmaeili</h2>
 
-<!-- Typing Animation -->
-<a href="https://github.com/Amirmahdi86Am">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Amirmahdi+Esmaeili;DevOps+%26+DevSecOps+Enthusiast;Linux+%7C+Docker+%7C+Kubernetes+%7C+CI%2FCD;Building%2C+automating+and+learning+every+day.;Turning+coffee+into+deployments+%E2%98%95" alt="Terminal typing animation: DevOps and DevSecOps enthusiast working with Linux, Docker, Kubernetes and CI/CD"/>
-</a>
-
-</div>
+<p>DevOps · DevSecOps · Frontend</p>
 
 <br/>
 
-<img align="right" width="40%" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated coding illustration"/>
+<table>
+<tr>
+<th width="280">DevOps</th>
+<th width="280">DevSecOps</th>
+<th width="280">Frontend</th>
+</tr>
+<tr>
+<td align="center" valign="top">
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,nginx,githubactions&perline=3" alt="Linux, Bash, Git, GitHub, Docker, Kubernetes, Nginx, GitHub Actions"/>
+<br/><br/>
+<details>
+<summary>More</summary>
+<br/>
+Linux &amp; Networking<br/>
+Task automation<br/>
+Docker &amp; Kubernetes<br/>
+CI/CD pipelines
+</details>
+</td>
+<td align="center" valign="top">
+<br/>
+<h1>🛡️</h1>
+<sub>Learning</sub>
+<br/><br/>
+<details>
+<summary>More</summary>
+<br/>
+Interested in bringing<br/>
+security into CI/CD pipelines
+</details>
+</td>
+<td align="center" valign="top">
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="HTML, CSS, JavaScript"/>
+<br/><br/>
+<details>
+<summary>More</summary>
+<br/>
+Building web interfaces
+</details>
+</td>
+</tr>
+</table>
 
-## 👋 Hey, I'm Amirmahdi
+<br/>
 
-**DevOps & DevSecOps enthusiast**, also interested in **Frontend Development**.
-
-```console
-$ ./amirmahdi.sh
-[+] Exploring Linux & Networking
-[+] Automating repetitive tasks
-[+] Learning Docker & Kubernetes
-[+] Building CI/CD pipelines
-```
-
-<br clear="right"/>
-
-## ⚡ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,kubernetes,nginx,githubactions,html,css,js&theme=dark" alt="Linux, Bash, Git, GitHub, Docker, Kubernetes, Nginx, GitHub Actions, HTML, CSS, JavaScript"/>
-
-## 🔁 The Way I Think
-
-`Code` → `Build` → `Test` → `Security Check` → `Deploy` → `Monitor` ↻
-
-## 🌐 Connect
-
-[LinkedIn](https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/) ·
-[Website](https://amirmahdi.infinityfree.me/) ·
-[Email](mailto:amirmahdiesmaeili2007@gmail.com) ·
-[Telegram](https://t.me/im_amirmahdipv)
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:111827,100:050816&height=140&section=footer" width="100%" alt=""/>
+<a href="https://www.linkedin.com/in/amirmahdi-esmaeili-b632a8459/"><img src="https://img.icons8.com/color/48/linkedin.png" width="40" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="https://amirmahdi.infinityfree.me/"><img src="https://img.icons8.com/color/48/domain.png" width="40" alt="Website"/></a>
+&nbsp;&nbsp;
+<a href="mailto:amirmahdiesmaeili2007@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="40" alt="Email"/></a>
+&nbsp;&nbsp;
+<a href="https://t.me/im_amirmahdipv"><img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="40" alt="Telegram"/></a>
 
 </div>
