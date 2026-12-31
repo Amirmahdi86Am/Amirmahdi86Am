@@ -12,8 +12,8 @@
 
 <table align="center" width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr>
-    <td width="50%" align="center" valign="top"><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" height="300" alt="Animated coding illustration"/></td>
-    <td width="50%" align="center" valign="top"><img src="./about-me.svg" width="100%" height="300" alt="About me: Frontend, DevOps and DevSecOps"/></td>
+    <td width="50%" align="center" valign="top"><img src="./about-me.svg" width="100%" height="330" alt="About me: Frontend, DevOps and DevSecOps"/></td>
+    <td width="50%" align="center" valign="top"><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" height="330" alt="Animated coding illustration"/></td>
   </tr>
 </table>
 
